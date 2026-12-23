@@ -2,5 +2,6 @@
 *.blend2
 __pycache__/
 *.pyc
+Documentation/generate_portfolio_models.py
 .DS_Store
 Thumbs.db

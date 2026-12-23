@@ -4,13 +4,13 @@ A collection of contemporary 3D design studies, Blender scenes, and project note
 
 ## Selected designs
 
-### Hydroelectric Turbine Generator Hall
+### Industrial Turbine Cutaway
 
-A modern hydroelectric powerhouse study with a large turbine casing, coupled generator, service access, and a spacious generating hall.
+A horizontal turbine-generator train study with exposed compressor and turbine stages, a guarded rotor shaft, support bearings, and overhead pipework.
 
-![Hydroelectric turbine generator hall render](Renders/Hydroelectric_Turbine_Hall.png)
+![Industrial turbine cutaway render](Renders/Industrial_Turbine_Cutaway.png)
 
-- [Editable Blender scene](Industrial-Models/Turbine/Hydroelectric_Turbine_Hall_Concept.blend)
+- [Editable Blender scene](Industrial-Models/Turbine/Industrial_Turbine_Cutaway.blend)
 - [Project notes](Industrial-Models/Turbine/README.md)
 
 ### Smart Grid Control Console
@@ -30,6 +30,6 @@ A current-generation operator console with live telemetry displays, flush contro
 
 ## Process and credits
 
-These concepts were created as procedural Blender scenes with AI assistance; the generation script is included. AI help is disclosed here and in each project page. No third-party geometry or textures were intentionally used.
+These concepts were created with AI assistance in Blender. AI help is disclosed here and in each project page. No third-party geometry or textures were intentionally used.
 
 Dimensions and polygon counts have not yet been measured. The models have not been imported into Roblox Studio, so no Roblox compatibility claim is made.

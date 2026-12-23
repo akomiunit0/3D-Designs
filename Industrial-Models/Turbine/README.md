@@ -1,23 +1,22 @@
-# Hydroelectric Turbine Generator Hall
+# Industrial Turbine Cutaway
 
 ## Design intent
 
-A modern hydroelectric powerhouse study inspired by the scale and orderly layout of turbine-generator halls. The visual concept pairs a teal turbine casing with a coupled generator, service walkway, and a bright structural hall.
+A horizontal industrial turbine-generator train study, presented as a cutaway to show its compressor stages, turbine rotor, shaft bearings, coupling, and pipework.
 
 ## Components
 
-The foreground assembly includes a turbine casing, inlet and draft outlet, generator housing with cooling ribs, drive shaft, guarded coupling, foundation, and service walkway. Repeated machinery and large hall windows establish the setting. Major components remain separate for editing.
+The Blender scene includes a generator housing, cooling ribs, rotor shaft, flexible coupling, compressor and turbine blade rows, stationary guide vanes, open casing rails, bearing pedestals, crossover pipe, service line, and a grounded skid. Parts remain separate for editing.
 
 ## Files
 
-- `Hydroelectric_Turbine_Hall_Concept.blend` — editable Blender scene.
-- `../../Renders/Hydroelectric_Turbine_Hall.png` — rendered preview.
-- `../../Documentation/generate_portfolio_models.py` — procedural scene generation source.
+- `Industrial_Turbine_Cutaway.blend` — editable Blender scene.
+- `../../Renders/Industrial_Turbine_Cutaway.png` — rendered preview.
 
 ## Process and disclosure
 
-This concept was generated with an AI-assisted Blender Python script. The script, editable scene, and render are included. Do not present this as manually modelled work.
+This concept was created with AI assistance in Blender. The editable scene and render are included. Do not present this as manually modelled work.
 
 ## Current limits
 
-Generated and rendered in Blender 5.3.1. This is a visual concept; dimensions, turbine performance, and manufacturing details are not validated specifications. Scale and polygon counts have not yet been measured. Roblox Studio import has not been tested.
+Generated and rendered in Blender 5.3.1. This is a visual concept; dimensions, thermodynamic performance, and manufacturing details are not validated specifications. Scale and polygon counts have not yet been measured. Roblox Studio import has not been tested.
