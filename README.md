@@ -4,13 +4,13 @@ A collection of contemporary 3D design studies, Blender scenes, and project note
 
 ## Selected designs
 
-### Ducted Tidal Turbine
+### Hydroelectric Turbine Generator Hall
 
-A contemporary tidal-stream generator concept with a swept three-blade rotor, composite shroud, sealed generator pod, and streamlined support mast.
+A modern hydroelectric powerhouse study with a large turbine casing, coupled generator, service access, and a spacious generating hall.
 
-![Tidal turbine render](Renders/Tidal_Turbine_Hero.png)
+![Hydroelectric turbine generator hall render](Renders/Hydroelectric_Turbine_Hall.png)
 
-- [Editable Blender scene](Industrial-Models/Turbine/Tidal_Turbine_Concept.blend)
+- [Editable Blender scene](Industrial-Models/Turbine/Hydroelectric_Turbine_Hall_Concept.blend)
 - [Project notes](Industrial-Models/Turbine/README.md)
 
 ### Smart Grid Control Console
