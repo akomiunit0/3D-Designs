@@ -11,8 +11,17 @@ A horizontal turbine-generator train with curved rotor blades, stationary guide 
 - [Editable Blender scene](Industrial-Models/Turbine/Industrial_Turbine_Cutaway.blend)
 - [Project notes](Industrial-Models/Turbine/README.md)
 
+## Axial Jet Engine Cutaway
+
+A fan and compressor sequence feeding an annular combustor, turbine stages, and a convergent exhaust nozzle, shown with one side of the casing opened.
+
+![Axial jet engine cutaway render](Renders/Jet_Engine_Cutaway.png)
+
+- [Editable Blender scene](Industrial-Models/Jet-Engine/Jet_Engine_Cutaway.blend)
+- [Project notes](Industrial-Models/Jet-Engine/README.md)
+
 ## Process and credits
 
-This concept was created with AI assistance in Blender. AI help is disclosed in the project notes. No third-party geometry or textures were intentionally used.
+The concepts were created with AI assistance in Blender. AI help is disclosed in each project note. No third-party geometry or textures were intentionally used.
 
 Dimensions, polygon counts, and engineering performance have not yet been validated. Roblox Studio import has not been tested.
