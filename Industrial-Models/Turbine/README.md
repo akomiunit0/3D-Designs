@@ -6,7 +6,7 @@ A horizontal industrial turbine-generator train study, presented as a cutaway to
 
 ## Components
 
-The Blender scene includes a generator housing, cooling ribs, rotor shaft, flexible coupling, compressor and turbine blade rows, stationary guide vanes, open casing rails, bearing pedestals, crossover pipe, service line, and a grounded skid. Parts remain separate for editing.
+The Blender scene includes a generator housing, cooling ribs, rotor shaft, flexible coupling, curved fan-like rotor blades, stationary guide vanes, open casing rails, bearing housings, a crossover pipe, and a braced steel frame with bolted feet. The cutaway leaves an axial path through the blade stages for steam flow. Parts remain separate for editing.
 
 ## Files
 
