@@ -6,7 +6,7 @@ A visual cutaway study of an axial-flow jet engine, arranged to show the sequenc
 
 ## Components
 
-The scene includes a swept inlet fan with a bolted intake lip, five compressor rotor rows with guide vanes and tip shrouds, annular combustor can liners, fuel injectors and igniters, three hot-section turbine rows with tip shrouds, a convergent nozzle with segmented petals, cutaway casing panels, and internal bearing collars. It is shown as an isolated engine without a display stand or labels.
+The scene includes a swept inlet fan with a bolted intake lip, five compressor rotor rows with guide vanes and tip shrouds, annular combustor can liners, fuel injectors and igniters, three hot-section turbine rows with tip shrouds, a convergent nozzle with segmented petals, cutaway casing panels, and internal bearing collars. A bolted steel A-frame stand and airflow annotations complete the presentation.
 
 ## Files
 
